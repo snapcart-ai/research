@@ -6,9 +6,9 @@ Research papers from [SnapCart AI](https://github.com/snapcart-ai).
 
 | Paper | Date | PDF |
 |-------|------|-----|
-| **SAM-Bench: A Comprehensive Benchmark for Evaluating AI Shopping Assistants** | Feb 2026 | [sam-bench.pdf](sam-bench.pdf) |
-| **SAM-1: A Domain-Specific Foundation Model for Commerce Reasoning** | Dec 2025 | [sam-1.pdf](sam-1.pdf) |
-| **The Commerce Evaluation Stack: A Taxonomy and Maturity Assessment of E-Commerce AI Benchmarks** | Nov 2025 | [commerce-eval-survey.pdf](commerce-eval-survey.pdf) |
+| **SAM-Bench: A Comprehensive Benchmark for Evaluating AI Shopping Assistants** | Feb 2026 | [PDF](SAM-Bench%20-%20A%20Comprehensive%20Benchmark%20for%20Evaluating%20AI%20Shopping%20Assistants.pdf) |
+| **SAM-1: A Domain-Specific Foundation Model for Commerce Reasoning** | Dec 2025 | [PDF](SAM-1%20-%20A%20Domain-Specific%20Foundation%20Model%20for%20Commerce%20Reasoning.pdf) |
+| **The Commerce Evaluation Stack: A Taxonomy and Maturity Assessment of E-Commerce AI Benchmarks** | Nov 2025 | [PDF](The%20Commerce%20Evaluation%20Stack%20-%20A%20Taxonomy%20and%20Maturity%20Assessment%20of%20E-Commerce%20AI%20Benchmarks.pdf) |
 
 ## Related Resources
 
